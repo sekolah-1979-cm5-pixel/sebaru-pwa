@@ -2,14 +2,14 @@
    Only the public static shell is cached. The live Apps Script reporting
    interface, submissions, admin data and PDFs are deliberately NOT cached.
 */
-const CACHE_NAME = 'sebaru-pwa-shell-v1';
+const CACHE_NAME = 'sebaru-pwa-shell-v2';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/apple-touch-icon.png'
+  './icon-192.png',
+  './icon-512.png',
+  './apple-touch-icon.png'
 ];
 
 self.addEventListener('install', event => {
